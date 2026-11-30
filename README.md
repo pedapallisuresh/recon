@@ -71,7 +71,7 @@ The MCP server uses STDIO. An MCP-compatible client can launch it from the repos
 
 ## Technology
 
-- TypeScript, Node.js 20+, pnpm workspaces
+- TypeScript, Node.js 20+, pnpm 10
 - Fastify API
 - MCP TypeScript SDK
 - Zod validation
@@ -85,7 +85,7 @@ The MCP server uses STDIO. An MCP-compatible client can launch it from the repos
 ### Prerequisites
 
 - Node.js 20 or newer
-- pnpm 9 or newer
+- pnpm 10
 - Optional Gemini API key for generated coaching text
 
 ### Install
